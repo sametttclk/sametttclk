@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="450" height="208" viewBox="0 0 450 208" fill="none" role="img" aria-labelledby="title-langs desc-langs">
   <title id="title-langs">Most Used Languages</title>
-  <desc id="desc-langs">Top programming languages across sametttclk repositories, updated 2026-12-09</desc>
+  <desc id="desc-langs">Top programming languages across sametttclk repositories, updated 2026-12-10</desc>
   <style>
     .header { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70a5fd; }
     .lang-name { font: 500 12.5px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c0caf5; }
@@ -67,5 +67,5 @@
       <text x="16" y="0" class="lang-name">C#</text>
       <text x="190" y="0" text-anchor="end" class="lang-pct">2.7%</text>
     </g>
-  <text x="432" y="198" text-anchor="end" class="footer">Updated 2026-12-09</text>
+  <text x="432" y="198" text-anchor="end" class="footer">Updated 2026-12-10</text>
 </svg>
